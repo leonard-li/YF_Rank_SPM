@@ -22,7 +22,7 @@ let package = Package(
         .target(
             name: "YF_Rank_Target",
             dependencies: [
-                "YF_Rank_Binary"
+                "YF_Rank_Binary",
                 .product(name: "YF_Auth", package: "YF_Auth_SPM")
             ]
         ),
